@@ -1,0 +1,7 @@
+# Arquivos-fonte (ficam no Drive; o site usa assets/img)
+/IMG_*.PNG
+/565FA476-*.png
+.claude/
+desktop.ini
+.DS_Store
+Thumbs.db
