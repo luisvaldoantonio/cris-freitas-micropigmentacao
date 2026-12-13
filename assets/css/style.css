@@ -526,7 +526,7 @@ html:not(.js) .hero__title .w>span,html.no-motion .hero__title .w>span{transform
 .after-hero{padding:clamp(26px,3vw,40px) var(--pad) 0}
 @media (max-width:1200px){.hero__hint{display:none}.hero__media{--r:20vw}}
 @media (max-width:767px){
-  .hero{padding:calc(var(--top) + 84px) var(--pad) 44px}
+  .hero{min-height:0;padding:calc(var(--top) + 64px) var(--pad) 40px}
   .hero__media{--r:34vw}
   .hero__media img{object-position:50% 18%}
   .hero__veil{background:linear-gradient(to top,rgba(52,30,36,.96) 8%,rgba(52,30,36,.62) 50%,rgba(52,30,36,.12) 74%,rgba(52,30,36,.5))}
