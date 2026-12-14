@@ -696,3 +696,6 @@ html.js:not(.hero-go) .hero__title{animation:heroSafeT .01s 7s forwards}
 .ba__pair figcaption{position:absolute;left:10px;top:10px;padding:6px 11px;border-radius:99px;background:rgba(59,42,47,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
 .ba__pair figure+figure figcaption{background:rgba(184,118,125,.85)}
 .hero__chip{white-space:nowrap}@media (max-width:374px){.hero__chip{font-size:9px;letter-spacing:.07em;padding:7px 11px}}
+/* hero: gradiente aplicado em cada palavra (o <em> com background-clip sumia com o texto) */
+.hero__title em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#F3CFC6;padding-right:0}
+.hero__title em .w>span{background:linear-gradient(100deg,#FFE3DD 0%,#F0C3BB 55%,#E8CF9F 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-right:.08em}
